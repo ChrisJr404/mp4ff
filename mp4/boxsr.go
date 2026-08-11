@@ -91,6 +91,7 @@ func init() {
 		"jpeg":    DecodeVisualSampleEntrySR,
 		"jpgC":    DecodeJpgCSR,
 		"kind":    DecodeKindSR,
+		"labl":    DecodeLablSR,
 		"leva":    DecodeLevaSR,
 		"ludt":    DecodeLudtSR,
 		"mdat":    DecodeMdatSR,

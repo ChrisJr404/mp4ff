@@ -100,6 +100,7 @@ func init() {
 		"jpeg":    DecodeVisualSampleEntry,
 		"jpgC":    DecodeJpgC,
 		"kind":    DecodeKind,
+		"labl":    DecodeLabl,
 		"leva":    DecodeLeva,
 		"ludt":    DecodeLudt,
 		"mdat":    DecodeMdat,
